@@ -1,0 +1,1 @@
+The Upper West Regional Lands Office intends to publish parcel boundary maps for Wa through a web portal. Some layers contain sensitive ownership information, while others are suitable for public viewing.
